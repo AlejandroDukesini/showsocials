@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Base mínima: el resto de los estilos vive en las clases del componente. */
+html {
+  scroll-behavior: smooth;
+  background-color: #05010f;
+}
+
+/* Barra de scroll acorde al tema oscuro (WebKit) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #05010f;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
