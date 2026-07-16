@@ -3,15 +3,7 @@
  * ---------------------------------------------------
  * Instalación:
  *   npm i framer-motion lucide-react
- *   (Tailwind CSS ya debe estar configurado en el proyecto)
- *
- * Uso:
- *   import LinkHub from "./LinkHub";
- *   export default function App() { return <LinkHub />; }
- *
- * 👇 TODO lo que tienes que editar está en el bloque "CONFIGURACIÓN" de abajo.
- *    El resto del archivo es motor de animación: no hace falta tocarlo.
- */
+**/
 
 import { useEffect, useRef, useState } from "react";
 import {
@@ -29,18 +21,15 @@ import { ArrowUpRight, MapPin, Mail, Sparkles } from "lucide-react";
 
 const PROFILE = {
   name: "Alejandro Duque (COLDEX)",
-  // Estos roles se escriben solos, uno tras otro, en bucle infinito.
-  roles: ["Fullstack Developer", "Diseñador de Producto", "Constructor de Marcas"],
+  roles: ["Fullstack Developer", "Desarrollador de progamas", "Constructor de Marcas"],
   bio: "Convierto ideas en interfaces que la gente recuerda. Rápidas, accesibles y con carácter.",
   location: "Armenia, Colombia",
   email: "alejandrinoduke@gmail.com",
-  // 📸 Reemplaza por tu foto: pon la imagen en /public y usa "/mi-foto.jpg",
-  //    o pega una URL absoluta (Cloudinary, GitHub, etc.).
   avatar: "/alejandro.jpeg",
-  available: true, // false → cambia la etiqueta a "Agenda cerrada"
+  available: true, 
 };
 
-// 🔗 Cambia los `href` por tus perfiles reales.
+
 const SOCIALS = [
   {
     id: "instagram",
@@ -61,11 +50,10 @@ const SOCIALS = [
     glow: "from-[#25D366] via-[#5affa0] to-[#128C7E]",
     ring: "group-hover:border-[#25D366]/60",
     shadow: "group-hover:shadow-[0_0_45px_-8px_rgba(37,211,102,0.65)]",
-    pulse: true, // ← el anillo que late; solo WhatsApp lo lleva
+    pulse: true,
   },
 ];
 
-// 🗂️ Tus proyectos reales. `cover` acepta ruta local ("/proyectos/x.jpg") o URL.
 const PROJECTS = [
   {
     category: "Landing Page",
@@ -81,20 +69,20 @@ const PROJECTS = [
     category: "IA",
     title: "SNAKE-X",
     description:
-      "Por medio de Machine Learning creé un programa web que entrena una IA para jugar Snake.",
+      "Por medio de Machine Learning creé un programa web que entrena una IA para jugar Snake. Desplegar en Github",
     stack: ["React", "Python", "JS"],
-    href: "https://ejemplo.com",
+    href: "https://ia-snake.netlify.app/",
     cover: "/snake.png",
     accent: "from-cyan-400 to-blue-600",
   },
   {
     category: "E-commerce",
-    title: "Kevin Ariza",
+    title: "Casa Renault",
     description:
-      "E-commerce + dashboard, acceso a productos, servicios y educación a nivel nacional.",
-    stack: ["Tailwind", "Java", "React", "Supabase"],
-    href: "https://ejemplo.com",
-    cover: "/kevin-ariza.png",
+      "E-commerce + dashboard, acceso a productos de repuestos de carros a nivel nacional.",
+    stack: ["Tailwind", "React", "Python"],
+    href: "https://casa-renault.netlify.app/",
+    cover: "/casa-renault.png",
     accent: "from-amber-400 to-rose-500",
   },
   {
@@ -103,8 +91,28 @@ const PROJECTS = [
     description:
       "Aplicación web para un restaurante para hacer reservar, pedidos por mesa y demás en una simplificación del 75 %.",
     stack: ["JS", "HTML", "Kotlin", "React"],
-    href: "http",
+    href: "https://rest-aurantapp.netlify.app/",
     cover: "/restaurant.png",
+    accent: "from-emerald-400 to-teal-600",
+  },
+  {
+    category: "E-Commerce",
+    title: "Ludoteca Valinor",
+    description:
+      "Sistema de comercio electrónico para el intercambio de cartas de TCG, Pokemón y otros en Cartago. Hecho con José Oquendo",
+    stack: ["JS", "React", "SQL", "Java"],
+    href: "https://ludovalinor.netlify.app/",
+    cover: "/valinor.png",
+    accent: "from-emerald-400 to-teal-600",
+  },
+  {
+    category: "SaaS",
+    title: "Personal Task Gestor",
+    description:
+      "Sistema de gestión de tareas en LocalStorage, aumentando tu eficiencia en un 100 %.",
+    stack: ["JS", "React", "Python"],
+    href: "h",
+    cover: "/task-gestor.png",
     accent: "from-emerald-400 to-teal-600",
   },
 ];
