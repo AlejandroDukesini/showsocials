@@ -111,7 +111,7 @@ const PROJECTS = [
     description:
       "Sistema de gestión de tareas en LocalStorage, aumentando tu eficiencia en un 100 %.",
     stack: ["JS", "React", "Python"],
-    href: "h",
+    href: "https://task-gestor.netlify.app/",
     cover: "/task-gestor.png",
     accent: "from-emerald-400 to-teal-600",
   },
